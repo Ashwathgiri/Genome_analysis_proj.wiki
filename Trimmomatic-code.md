@@ -1,4 +1,6 @@
-Trimmomatic 
+
+** Trimmomatic **
+
 
 #!/bin/bash
 #SBATCH -A uppmax2025-3-3
