@@ -13,7 +13,7 @@ bash
 #SBATCH -J QUAST                 # Job name
 #SBATCH -o %j.out                # Standard output
 #SBATCH -e %j.err                # Standard error
-#SBATCH --mail-user=gashwat@gmail.com  # Notification email
+#SBATCH --mail-user=             # Notification email
 #SBATCH --mail-type=END,FAIL     # Email conditions
 
 ```
