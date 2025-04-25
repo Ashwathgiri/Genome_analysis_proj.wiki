@@ -1,5 +1,3 @@
-# QUAST Genome Assembly Evaluation Script
-
 ## Purpose
 This SLURM batch script evaluates three polished genome assemblies using QUAST (Quality Assessment Tool for Genome Assemblies) on the UPPMAX Snowy cluster.
 
