@@ -7,7 +7,7 @@ bash
 #!/bin/bash
 #SBATCH -A uppmax2025-3-3        # Project account
 #SBATCH -p core                  # Compute partition
-#SBATCH -n 8                     # 8 CPU cores reserved
+#SBATCH -n 2                     # 2 CPU cores reserved
 #SBATCH -t 2-00:00:00            # Max runtime (2 days)
 #SBATCH -M snowy                 # Cluster specification
 #SBATCH -J QUAST                 # Job name
@@ -35,7 +35,7 @@ bash
 #!/bin/bash
 #SBATCH -A uppmax2025-3-3        
 #SBATCH -p core                  
-#SBATCH -n 8                     
+#SBATCH -n 2                     
 #SBATCH -t 2-00:00:00            
 #SBATCH -M snowy                 
 #SBATCH -J QUAST                 
