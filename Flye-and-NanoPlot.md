@@ -12,7 +12,9 @@
 
 # Load modules
 module load bioinfo-tools
+
 module load Flye
+
 module load NanoPlot
 
 # ---------------------
