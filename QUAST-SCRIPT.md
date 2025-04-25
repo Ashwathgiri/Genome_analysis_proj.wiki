@@ -17,7 +17,7 @@ bash
 #SBATCH --mail-type=END,FAIL     # Email conditions
 
 ```
-**Quast Execution Parameters**
+# Quast Execution Parameters 
 
 * Threads per analysis : 2 
 * Output : HTML reports with assembly metrics 
@@ -29,5 +29,40 @@ bash
 | SRR24413072   | /proj/.../polished_assembly/SRR24413072/polished_sequence.fasta | /proj/uppmax2025-3-3/nobackup/work/ashwath/assessment/SRR24413072             |
 | SRR24413081   | /proj/.../polished_assembly/SRR24413081/polished_sequence.fasta | /proj/uppmax2025-3-3/nobackup/work/ashwath/assessment/SRR24413081             |
 
+# Complete Script 
+
+bash
+#!/bin/bash
+#SBATCH -A uppmax2025-3-3        
+#SBATCH -p core                  
+#SBATCH -n 8                     
+#SBATCH -t 2-00:00:00            
+#SBATCH -M snowy                 
+#SBATCH -J QUAST                 
+#SBATCH -o %j.out               
+#SBATCH -e %j.err                
+#SBATCH --mail-user=gashwat@gmail.com  
+#SBATCH --mail-type=END,FAIL     
 
 
+# Load required modules
+
+module load bioinfo-tools
+
+module load quast
+
+# Run QUAST on three samples in sequence
+quast.py \
+  /proj/uppmax2025-3-3/nobackup/work/ashwath/assembly/polished_assembly/SRR24413066/polished_sequence.fasta \
+  -o /proj/uppmax2025-3-3/nobackup/work/ashwath/assessment/SRR24413066 \
+  --threads 2
+
+quast.py \
+  /proj/uppmax2025-3-3/nobackup/work/ashwath/assembly/polished_assembly/SRR24413072/polished_sequence.fasta \
+  -o /proj/uppmax2025-3-3/nobackup/work/ashwath/assessment/SRR24413072 \
+  --threads 2
+
+quast.py \
+  /proj/uppmax2025-3-3/nobackup/work/ashwath/assembly/polished_assembly/SRR24413081/polished_sequence.fasta \
+  -o /proj/uppmax2025-3-3/nobackup/work/ashwath/assessment/SRR24413081 \
+  --threads 2
