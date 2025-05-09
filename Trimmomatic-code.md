@@ -40,7 +40,7 @@ SLURM Configuration
 | Unpaired R2 | `SAMPLE_R2_unpaired.fq.gz` |
 
 # Complete Script
-
+```
 #!/bin/bash
 #SBATCH -A uppmax2025-3-3
 #SBATCH -p core
@@ -80,4 +80,4 @@ do
       ILLUMINACLIP:${ADAPTERS}:2:30:10 \
       SLIDINGWINDOW:4:20 MINLEN:50
 done
-
+```
