@@ -30,7 +30,7 @@ bash
 | SRR24413081   | /proj/.../polished_assembly/SRR24413081/polished_sequence.fasta | /proj/uppmax2025-3-3/nobackup/work/ashwath/assessment/SRR24413081             |
 
 # Complete Script 
-
+```
 bash
 #!/bin/bash
 #SBATCH -A uppmax2025-3-3        
@@ -43,7 +43,6 @@ bash
 #SBATCH -e %j.err                
 #SBATCH --mail-user=gashwat@gmail.com  
 #SBATCH --mail-type=END,FAIL     
-
 
 # Load required modules
 
@@ -66,3 +65,4 @@ quast.py \
   /proj/uppmax2025-3-3/nobackup/work/ashwath/assembly/polished_assembly/SRR24413081/polished_sequence.fasta \
   -o /proj/uppmax2025-3-3/nobackup/work/ashwath/assessment/SRR24413081 \
   --threads 2
+```
