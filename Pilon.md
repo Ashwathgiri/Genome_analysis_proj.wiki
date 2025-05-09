@@ -1,4 +1,4 @@
-## Pilon
+## Purpose
 This SLURM batch script performs genome polishing for three assemblies using Pilon on the UPPMAX Snowy cluster. Each sample is processed individually, aligning BAM files against initial assemblies to improve sequence quality.
 
 ## SLURM Configuration
