@@ -75,8 +75,59 @@ All three Streptomyces rimosus strains (SRR24413066, SRR24413072, and SRR2441308
 
 The following bar chart displays the top 10 most frequent gene products, including all annotations such as "hypothetical protein" and "putative protein". These uncharacterized entries dominate the annotation set, as is common in microbial genomes.
 
-<img width="1438" alt="Screenshot 2025-05-18 at 11 55 02 PM" src="https://github.com/user-attachments/assets/3a62a38a-8a59-4edc-81b8-
-10082a1f15d2" />
+
+<img width="1220" alt="Screenshot 2025-05-18 at 11 54 12 PM" src="https://github.com/user-attachments/assets/de112851-f601-4093-9098-a79de6961ef6" />
 
 
-Over 50% of annotated genes are hypothetical, reflecting the high novelty and uncharacterized content typical in Streptomyces genomes.
+This bar chart visualizes the top gene products annotated across three Streptomyces rimosus strains:
+
+* SRR24413066 (Red)
+
+* SRR24413072 (Green)
+
+* SRR24413081 (Blue)
+
+The y-axis shows the gene product name, and the x-axis shows the count (number of genes annotated with that product name) in each strain. Bars are grouped by gene product, color-coded by strain.
+
+## Dominant Features
+
+1. Hypothetical protein (far right, 4000+ counts):
+
+* By far the most abundant annotation in all three strains.
+
+* Reflects the high degree of uncharacterized ORFs (open reading frames) in microbial genomes.
+
+* Slightly higher in SRR24413072, suggesting potential overprediction or strain-specific genetic novelty.
+
+2. Putative protein:
+
+* Second-most frequent label.
+
+* Also indicates unconfirmed function, albeit with some sequence homology.
+
+* Almost negligible in comparison to “hypothetical”, yet still non-trivial (~50–100 annotations).
+
+#  Filtered Gene Product Frequencies
+
+To gain more biological insight, "hypothetical protein" and "putative protein" entries were excluded. The resulting plot focuses on well-annotated genes, such as transporters, kinases, and biosynthetic enzymes.
+
+<img width="1440" alt="Screenshot 2025-05-19 at 12 15 16 AM" src="https://github.com/user-attachments/assets/7d184776-60f2-449c-bac4-45dc431a35cd" />
+
+* Vitamin B12 import ATP-binding protein (BtuD) is the most consistently annotated gene product across all three strains, suggesting its strong conservation and essential role in cofactor transport.
+
+* Kinases such as PknD and SasA, as well as the regulator DegU, indicate a shared and possibly robust signal transduction and transcriptional regulation mechanism among the strains.
+
+* Biosynthetic genes like Dimodular nonribosomal peptide synthase and 2-methoxy-6-polyprenyl-1,4-benzoquinol methylase point to the strains' potential for producing secondary metabolites (e.g., antibiotics or bioactive compounds).
+
+* Acyl-CoA dehydrogenase and phosphoglycolate phosphatase highlight involvement in core metabolic processes like fatty acid breakdown and phosphonate metabolism.
+
+* HTH-type transcriptional regulator BetI suggests the presence of DNA-binding regulatory modules that may be important for environmental response or metabolic control.
+
+# Interpretation of Inter-strain Patterns
+
+* The distribution of genes looks consistent across strains, which could possibly suggest conserved functional modules. 
+
+* Minor differences in counts (e.g., SasA or nonribosomal peptide synthase) may indicate subtle differences in regulation or metabolic focus.
+
+* SRR24413081 appears to have slightly higher counts in several biosynthetic-related proteins, possibly reflecting enhanced or retained secondary metabolism potential.
+
