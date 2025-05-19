@@ -66,3 +66,29 @@ quast.py \
   -o /proj/uppmax2025-3-3/nobackup/work/ashwath/assessment/SRR24413081 \
   --threads 2
 ```
+
+# Analysis and Results 
+
+The bar plot below compares five key genome assembly metrics across three *Streptomyces rimosus* strains — SRR24413066, SRR24413072, and SRR24413081 — based on QUAST analysis of the polished genome assemblies.
+
+<img width="1440" alt="Screenshot 2025-05-19 at 2 00 49 AM" src="https://github.com/user-attachments/assets/2c476c57-8db3-4d54-899a-3e76ebfaf9f7" />
+
+
+## Metrics Summary
+
+| Metric              | SRR24413066 | SRR24413072 | SRR24413081 |
+|---------------------|-------------|-------------|-------------|
+| **Contigs**             | 4           | 2           | 4           |
+| **GC Content (%)**      | 72.00       | 71.89       | 72.00       |
+| **Largest Contig (bp)** | 6.99 Mb     | 9.36 Mb     | 7.01 Mb     |
+| **N50 (bp)**            | 6.99 Mb     | 9.36 Mb     | 7.01 Mb     |
+| **Total Length (bp)**   | 8.77 Mb     | 9.65 Mb     | 8.78 Mb     |
+
+#  Observations
+
+- **SRR24413072** has the most contiguous assembly (2 contigs) and the highest N50 and largest contig size (~9.36 Mb).
+- All three assemblies have consistent **GC content** (~72%), typical for *Streptomyces*.
+- The **total genome length** of SRR24413072 is also the longest (~9.65 Mb), suggesting more complete assembly or strain-specific expansion.
+- No ambiguous bases (`N's per 100 kbp = 0`) were found in any of the assemblies.
+
+
