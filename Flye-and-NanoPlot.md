@@ -116,3 +116,63 @@ From the flye output, we can identify contigs labeled as repeat regions in Flye 
 <img width="687" alt="Screenshot 2025-05-19 at 3 46 19 AM" src="https://github.com/user-attachments/assets/b997a927-22ed-4634-a4d8-50afe14e237c" />
 
 > Shows most reads fall between 1 kb and 12 kb, with a peak around 5–6 kb. Long-tail distribution extending to ~68 kb.
+
+2. Read Length vs Quality (Dot Plot)
+
+<img width="755" alt="Screenshot 2025-05-19 at 8 35 25 PM" src="https://github.com/user-attachments/assets/7a235d57-b332-4eb9-a648-ee4699dede49" />
+
+> Dense clustering of reads with Q13–Q15 between 5–10 kb - Long reads (>30 kb) show wider quality variability
+
+3. KDE Plot (Read Length vs Quality)
+
+<img width="757" alt="Screenshot 2025-05-19 at 8 38 04 PM" src="https://github.com/user-attachments/assets/7ee37cf5-69f9-4369-aa7e-0192ee6f943d" />
+
+
+> Highest density near Q14 and 6–9 kb - Smooth quality distribution without severe degradation
+
+### Strain: SRR24413072
+
+1. Histogram of Read Lengths
+
+<img width="707" alt="Screenshot 2025-05-19 at 8 50 35 PM" src="https://github.com/user-attachments/assets/fb7370a6-d614-4626-8ddd-f1e08b6bed6e" />
+
+> Peak between 6–8 kb - Long reads up to ~72 kb observed
+
+2. Read Length vs Quality (Dot Plot)
+
+<img width="674" alt="Screenshot 2025-05-19 at 8 59 57 PM" src="https://github.com/user-attachments/assets/aeb5fe65-f283-4a0f-8d4a-4234270001d2" />
+
+> Core read cluster: Q13–14, length ~5–10 kb - A few long reads show reduced Q-scores
+
+3. KDE Plot
+
+<img width="671" alt="Screenshot 2025-05-19 at 9 00 42 PM" src="https://github.com/user-attachments/assets/c7505697-dfd8-4f01-8b20-cde35e421d7a" />
+
+> Smooth, strong signal in high-quality mid-length reads - Clear high-quality basecalling throughout dataset
+
+###Strain: SRR24413081
+
+1. Histogram of Read Lengths
+
+<img width="440" alt="Screenshot 2025-05-19 at 9 09 01 PM" src="https://github.com/user-attachments/assets/5cc501fc-f77a-4c45-a171-9ecef465ba69" />
+
+
+> Broader distribution; peak at ~6–7 kb - Long reads extend to ~57 kb
+
+2. Read Length vs Quality (Dot Plot)
+
+<img width="672" alt="Screenshot 2025-05-19 at 9 09 37 PM" src="https://github.com/user-attachments/assets/ead08d86-b28a-4ec8-917c-5eda7f61c5b8" />
+
+> Quality remains stable (Q14) for reads 5–10 kb - Noticeable drop in Q-score for reads >30 kb
+
+3. KDE Plot
+
+<img width="673" alt="Screenshot 2025-05-19 at 9 10 09 PM" src="https://github.com/user-attachments/assets/533ed745-92f0-4c7a-aa46-b42e5f711505" />
+
+>Consistent basecalling quality across high-yield region
+
+## Complete analysis 
+
+
+ 
+
