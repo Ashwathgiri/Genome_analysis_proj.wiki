@@ -99,11 +99,11 @@ Using the Flye assembler to generate long-read assemblies for three Streptomyces
 
 From the flye output, we can identify contigs labeled as repeat regions in Flye output
 
-| Strain       | Repeat Contig | Length (bp) | Coverage |
-|--------------|---------------|-------------|----------|
-| SRR24413066  | contig_3      | 550,785     | 340×     |
-| SRR24413081  | contig_3      | 1,032,000   | 197×     |
-| SRR24413081  | contig_4      | 550,827     | 291×     |
+| Strain       | Repeat Contig | Length (bp) | 
+|--------------|---------------|-------------|
+| SRR24413066  | contig_3      | 550,785     | 
+| SRR24413081  | contig_3      | 1,032,000   |
+| SRR24413081  | contig_4      | 550,827     | 
 
 # Nanoplot QC
 
@@ -150,7 +150,7 @@ From the flye output, we can identify contigs labeled as repeat regions in Flye 
 
 > Smooth, strong signal in high-quality mid-length reads - Clear high-quality basecalling throughout dataset
 
-###Strain: SRR24413081
+### Strain: SRR24413081
 
 1. Histogram of Read Lengths
 
