@@ -69,6 +69,12 @@ quast.py \
 
 # Analysis and Results 
 
+## Plot results of the different strains 
+
+###
+
+## Comparitive bar plots 
+
 The bar plot below compares five key genome assembly metrics across three *Streptomyces rimosus* strains — SRR24413066, SRR24413072, and SRR24413081 — based on QUAST analysis of the polished genome assemblies.
 
 <img width="1440" alt="Screenshot 2025-05-19 at 2 00 49 AM" src="https://github.com/user-attachments/assets/2c476c57-8db3-4d54-899a-3e76ebfaf9f7" />
