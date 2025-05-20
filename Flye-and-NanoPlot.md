@@ -173,6 +173,79 @@ From the flye output, we can identify contigs labeled as repeat regions in Flye 
 
 ## Complete analysis 
 
+Nanopore sequencing data for these three Streptomyces rimosus strains, SRR24413066, SRR24413072, and SRR24413081 was carried out, a few key patterns stood out. With nanoplot we can get a clear picture of read lengths, quality scores, and overall sequencing performance. Out of many plots that were generated only these plots were focused on.
+
+The read length distributions followed the usual long-read trends, but each strain had its own quirks. SRR24413066 had most of its reads in the 1–12 kb range, with a noticeable peak around 5–6 kb. SRR24413072 was comparatively better not only did it have a broader spread of reads (peaking at 6–8 kb), but it also had some impressive long reads, stretching beyond 70 kb. SRR24413081, meanwhile, had a higher average read length (~7.7 kb) but fewer of those ultra-long outliers compared to SRR24413072.
+
+Quality-wise, all three datasets held up well. The scatter plots showed tight clusters of high-quality reads (Q13–15) in that sweet spot of 5–10 kb. Sure, the really long reads (up to ~72 kb) took a slight hit in quality (Q10–12), but that’s pretty typical for ultra-long Nanopore reads. SRR24413081 had a bit more variability in quality for those extended reads, but the bulk of the data was still solid.
+The KDE plots backed this up—clean, single-peaked distributions centered around Q14 and read lengths of 6–9 kb. SRR24413081’s curve leaned a little more toward longer reads, which makes sense given its higher average length, but without sacrificing much quality.
+
+So, what’s the takeaway? SRR24413072 strain was better performing, good quality, solid read lengths, and the highest yield. SRR24413081, while it had fewer reads overall, boasted better average length and N50, which could mean smoother assembly down the line. And crucially, all three datasets looked clean enough for assembly and polishing, with no red flags.
+
+# Nanostats summary
+
+##  Sample Results
+
+### SRR24413066
+```text
+▪ Total bases: 1.63 Gb
+▪ Read count: 235,425
+▪ Mean length: 6,909 bp (N50: 10,846 bp)
+▪ Mean quality: Q13.7
+▪ Q12+ reads: 84.7%
+▪ Longest read: 68,059 bp (Q14.9)
+
+```
+
+### SRR24413072
+
+```
+▪ Total bases: 2.22 Gb
+▪ Read count: 318,490
+▪ Mean length: 6,973 bp (N50: 10,626 bp)
+▪ Mean quality: Q13.7
+▪ Q12+ reads: 85.1%
+▪ Longest read: 72,764 bp (Q13.4) [Longest in dataset]
+
+```
+
+### SRR24413081
+```
+▪ Total bases: 1.03 Gb
+▪ Read count: 133,447
+▪ Mean length: 7,709 bp (N50: 12,007 bp) [Highest]
+▪ Mean quality: Q13.8
+▪ Q12+ reads: 85.0%
+▪ Longest read: 57,683 bp (Q9.9)
+
+```
+
+## Tabular comparative  Summary
+
+| Metric          | SRR24413066 | SRR24413072 | SRR24413081 |
+|-----------------|------------:|------------:|-----------:|
+| **Total reads** | 235,425     | 318,490     | 133,447    |
+| **Total bases** | 1.63 Gb     | 2.22 Gb     | 1.03 Gb    |
+| **Mean length** | 6,909 bp    | 6,973 bp    | 7,709 bp   |
+| **N50**        | 10,846 bp   | 10,626 bp   | 12,007 bp  |
+| **Mean Q-score**| 13.7        | 13.7        | 13.8       |
+| **% ≥ Q12**    | 84.7%       | 85.1%       | 85.0%      |
+| **Longest read**| 68,059 bp   | 72,764 bp   | 57,683 bp  |
+
+### conclusion
+
+All three datasets are of high quality and suitable for downstream analysis. But we may need to choose depending on what we are looking for because each strain has their own perks, for example: 
+
+Maximum yield → SRR24413072
+
+Best assembly continuity → SRR24413081
+
+Balanced profile → SRR24413066
+
+
+
+
+
 
  
 
