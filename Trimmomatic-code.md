@@ -81,3 +81,15 @@ do
       SLIDINGWINDOW:4:20 MINLEN:50
 done
 ```
+# Analysis and observation 
+
+Trimmomatic was used to remove adapter sequences and low-quality bases from Illumina paired-end reads. The trimming was based on initial quality inspection from FastQC, which showed the presence of 3′-end quality drops and adapter contamination. This method also enabled us to align and trim sequences for further analysis like mapping and annotation. To clearly explain the analysis we can have a closer look on the parameters set to perform the analysis 
+
+```ILLUMINACLIP:TruSeq3-PE.fa:2:30:10``` —  For adapter removal
+
+```SLIDINGWINDOW:4:20``` — Trim when average quality in a 4-base window drops below Q20
+
+```MINLEN:50``` — Discard reads shorter than 50 bp
+
+This gives 2 reads per process one which is trimmed, high-quality paired reads, and the other is orphan reads from pairs 
+
