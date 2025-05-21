@@ -16,7 +16,7 @@ SLURM Configuration
 #SBATCH --mail-type=END,FAIL
 ```
 
-# Tools & Parameters
+#  Parameters used 
 
 | Tool        | Purpose                            | Key Parameters / Options                                        |
 | ----------- | ---------------------------------- | --------------------------------------------------------------- |
