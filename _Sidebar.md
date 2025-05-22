@@ -3,7 +3,7 @@
 - [Home](Home)
 
 ## 🔧 Preprocessing
-- [Trimmomatic Code](Trimming of aligned sequence)
+- [Trimming using trimmomatic](Trimmomatic Code)
 
 ## 🧪 Assembly & Polishing
 - [Flye and NanoPlot](Flye-and-NanoPlot)
