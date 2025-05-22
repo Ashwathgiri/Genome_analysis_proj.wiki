@@ -76,7 +76,7 @@ java -Xmx16G -jar $PILON_HOME/pilon.jar \
   --threads 4
 
 ```
-Results and observation
+##Results and observation
 
 Following the pipeline workflow, I first processed the Illumina reads through quality control and trimming steps to ensure clean input data. These refined reads were then aligned against our long-read Flye assembly using BWA's mapping algorithm. The resulting alignments served as the foundation for genome polishing with Pilon, which should correct small errors like single-base mismatches and minor indels by capitalizing on Illumina's high sequencing accuracy.
 
