@@ -17,9 +17,9 @@ This SLURM batch script performs genome polishing for three assemblies using Pil
 #SBATCH --mail-type=END,FAIL     # Email on job end or failure
 ```
 
-# Pilon Execution Parameters
+# Parameters used
 
-* Threads per sample: 8
+* Threads per sample: 4
 * Memory: 16 GB per run
 * Input: Assembled genome (FASTA) + mapped reads (BAM)
 * Output: Polished genome in current directory
@@ -76,3 +76,17 @@ java -Xmx16G -jar $PILON_HOME/pilon.jar \
   --threads 4
 
 ```
+Results and observation
+
+Following the pipeline workflow, I first processed the Illumina reads through quality control and trimming steps to ensure clean input data. These refined reads were then aligned against our long-read Flye assembly using BWA's mapping algorithm. The resulting alignments served as the foundation for genome polishing with Pilon, which should correct small errors like single-base mismatches and minor indels by capitalizing on Illumina's high sequencing accuracy.
+
+One minor drawback is that a .changes file wasn't generated because on further analysis we would be able to distinguish if there was no significant changes. If generated we could have seen the visual changes in the summary text that was provided by pilon
+
+For all three bacterial strains - HP126 (SRR24413066), R7 (SRR24413072), and DV3 (SRR24413081) - this polishing helped generate improved genome sequences (```polished_sequence.fasta```) that represent our final, assemblies. These polished genomes are later used for multiple downstream analyses:
+
+• Assembly validation through QUAST's comprehensive metrics
+• Detailed genome comparisons using MUMmer's alignment capabilities
+• Complete gene annotation via PROKKA
+• Visual comparative genomics with ACT combined with R
+
+The polished assemblies also enable RNA-seq analysis in the parallel pipeline branch, where they provide the reference framework for accurate transcript alignment and subsequent differential expression analysis with DESeq2. This integrated approach ensures both structural and functional genomic insights are derived from the most accurate possible genome sequences.
