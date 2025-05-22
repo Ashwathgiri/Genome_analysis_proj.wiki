@@ -2,7 +2,7 @@
 
 - [Home](Home)
 
-## 🔧 Preprocessing
+##  Preprocessing
 - [Trimming using trimmomatic](Trimmomatic-code)
 
 ##  Assembly & Polishing
