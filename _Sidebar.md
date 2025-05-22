@@ -3,7 +3,7 @@
 - [Home](Home)
 
 ## 🔧 Preprocessing
-- [Trimmomatic Code for sparta](Trimmomatic-code)
+- [Trimming using trimmomatic](Trimmomatic-code)
 
 ## 🧪 Assembly & Polishing
 - [Flye and NanoPlot](Flye-and-NanoPlot)
