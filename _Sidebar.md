@@ -1,16 +1,16 @@
-# 🧬 Genome Assembly Wiki
+#  Genome Assembly Wiki
 
 - [Home](Home)
 
 ## 🔧 Preprocessing
 - [Trimming using trimmomatic](Trimmomatic-code)
 
-## 🧪 Assembly & Polishing
+##  Assembly & Polishing
 - [Flye and NanoPlot](Flye-and-NanoPlot)
 - [Pilon](Pilon)
 
-## 🧬 Annotation
+##  Annotation
 - [Prokka](Prokka)
 
-## 📊 Quality Assessment
+##  Quality Assessment
 - [QUAST](QUAST)
