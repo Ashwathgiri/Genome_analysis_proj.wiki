@@ -1,30 +1,30 @@
--  **Genome Analysis Project**
+-  ### **Genome Analysis Project**
 
 
--  **Quality Control**
+-  ### **Quality Control**
   - [FastQC Analysis](qc/fastqc.md)
   - [NanoPlot (Long Reads)](qc/nanoplot.md)
 
--  **Preprocessing**
+-  ### **Preprocessing**
   - [Trimmomatic Workflow](trimming/trimmomatic.md)
 
--  **Genome Assembly**
+-  ### **Genome Assembly**
   - [Flye Assembly](assembly/flye.md)
   - [Pilon Polishing](assembly/pilon.md)
 
--  **Genome Assembly Quality**
+-  ### **Genome Assembly Quality**
   - [QUAST Evaluation](quality/quast.md)
   - [BWA Alignment & Observations](quality/bwa.md)
 
--  **Gene Annotation**
+-  ### **Gene Annotation**
   - [Prokka Annotation Summary](annotation/prokka.md)
 
--  **Genome Comparison**
+-  ### **Genome Comparison**
   - [MUMmer Analysis](comparison/mummer.md)
   - [Synteny (R7 vs HP126)](comparison/synteny.md)
   - [ACT + R Workflow](comparison/act_analysis.md)
 
--  **RNA-seq Analysis**
+-  ### **RNA-seq Analysis**
   - [RNA Short Reads Overview](rnaseq/index.md)
   - [Expression Quantification](rnaseq/featurecounts.md)
   - [Differential Expression: DESeq2](rnaseq/deseq2.md)
