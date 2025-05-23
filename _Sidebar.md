@@ -20,7 +20,7 @@
   - [Prokka Annotation](prokka)
 
 -  ### **Genome Comparison**
-  - [MUMmer Analysis](comparison/mummer.md)
+  - [MUMmer Analysis](Synterny-analysis)
   - [Synteny (R7 vs HP126)](comparison/synteny.md)
   - [ACT + R Workflow](comparison/act_analysis.md)
 
