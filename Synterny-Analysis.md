@@ -1,6 +1,6 @@
 # MuMmer : A short brief 
 
-To explore large-scale genomic differences between strains, I used MUMmer, a tool designed for fast and accurate alignment of whole genome assemblies. This type of analysis, often referred to as synteny analysis, helps identify conserved regions, structural variations, and rearrangements by comparing the order and orientation of sequences across genomes. It’s especially useful when working with closely related strains, as it allows us to visualize how much of the genome remains aligned and where key differences—like insertions, deletions, or rearrangements—occur. This sets the stage for interpreting how genetic changes may relate to observed phenotypic differences, such as increased antibiotic production in a mutagenized strain.
+To explore large scale genomic differences between strains, I used MUMmer, a tool designed for fast and accurate alignment of whole genome assemblies. This type of analysis, often referred to as synteny analysis, helps identify conserved regions, structural variations, and rearrangements by comparing the order and orientation of sequences across genomes. It’s especially useful when working with closely related strains, as it allows us to visualize how much of the genome remains aligned and where key differences like insertions, deletions, or rearrangements that may occur. This sets the stage for interpreting how genetic changes may relate to observed phenotypic differences, such as increased antibiotic production in a mutagenized strain.
 
 ## Complete Slurm configuration 
 
