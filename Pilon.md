@@ -7,7 +7,7 @@ This SLURM batch script performs genome polishing for three assemblies using Pil
 #!/bin/bash
 #SBATCH -A uppmax2025-3-3        # Project account
 #SBATCH -p core                  # Compute partition
-#SBATCH -n 8                     # Reserve 8 CPU cores
+#SBATCH -n 2                     # Reserve 2 CPU cores
 #SBATCH -t 2-00:00:00            # Max runtime (2 days)
 #SBATCH -M snowy                 # Cluster specification
 #SBATCH -J pilon_polish          # Job name
@@ -19,7 +19,7 @@ This SLURM batch script performs genome polishing for three assemblies using Pil
 
 # Parameters used
 
-* Threads per sample: 4
+* Threads per sample: 2
 * Memory: 16 GB per run
 * Input: Assembled genome (FASTA) + mapped reads (BAM)
 * Output: Polished genome in current directory
@@ -57,7 +57,7 @@ java -Xmx16G -jar $PILON_HOME/pilon.jar \
   --genome /proj/uppmax2025-3-3/nobackup/work/ashwath/bwa_mapping/SRR24413066/assembly.fasta \
   --frags  /proj/uppmax2025-3-3/nobackup/work/ashwath/bwa_mapping/SRR24413066/aligned_reads.bam \
   --output polished_sequence \
-  --threads 4
+  --threads 2
 
 # Sample 2: SRR24413072
 cd /proj/uppmax2025-3-3/nobackup/work/assembly/polished_assembly/SRR24413072
@@ -65,7 +65,7 @@ java -Xmx16G -jar $PILON_HOME/pilon.jar \
   --genome /proj/uppmax2025-3-3/nobackup/work/ashwath/bwa_mapping/SRR24413072/assembly.fasta \
   --frags  /proj/uppmax2025-3-3/nobackup/work/ashwath/bwa_mapping/SRR24413072/aligned_reads.bam \
   --output polished_sequence \
-  --threads 4
+  --threads 2
 
 # Sample 3: SRR24413081
 cd /proj/uppmax2025-3-3/nobackup/work/assembly/polished_assembly/SRR24413081
@@ -73,7 +73,7 @@ java -Xmx16G -jar $PILON_HOME/pilon.jar \
   --genome /proj/uppmax2025-3-3/nobackup/work/ashwath/bwa_mapping/SRR24413081/assembly.fasta \
   --frags  /proj/uppmax2025-3-3/nobackup/work/ashwath/bwa_mapping/SRR24413081/aligned_reads.bam \
   --output polished_sequence \
-  --threads 4
+  --threads 2
 
 ```
 ## Results and observation
