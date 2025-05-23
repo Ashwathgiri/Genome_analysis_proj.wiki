@@ -25,8 +25,8 @@
   - [ACT + R Workflow](Synterny-analysis/#ACT-analysis)
 
 -  ### **RNA-seq Analysis**
-  - [RNA Short Reads Overview](rnaseq/index.md)
-  - [Expression Quantification](rnaseq/featurecounts.md)
-  - [Differential Expression: DESeq2](rnaseq/deseq2.md)
-  - [Volcano Plot & Result Summary](rnaseq/visualization.md)
+  - [RNA Short Reads Overview](RNA-short-reads)
+  - [Expression Quantification](RNA-short-reads/featurecounts)
+  - [Differential Expression: DESeq2](RNA-short-reads/deseq2)
+  - [Volcano Plot & Result Summary](RNA-short-reads/visualization.md)
 
