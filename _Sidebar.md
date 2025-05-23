@@ -26,7 +26,6 @@
 
 -  ### **RNA-seq Analysis**
   - [RNA Short Reads Overview](RNA-short-reads)
-  - [Expression Quantification](RNA-short-reads/featurecounts)
   - [Differential Expression: DESeq2](RNA-short-reads/deseq2)
-  - [Volcano Plot & Result Summary](RNA-short-reads/visualization.md)
+  - [Analysis](RNA-short-reads/visualization.md)
 
