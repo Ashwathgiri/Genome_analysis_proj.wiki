@@ -64,7 +64,7 @@ echo "All comparisons done!"
 
 > Under this R7_vs_HP126 were kept as the main focus
 
-## Analysis an observation
+## Analysis and observation
 
 ### R7 vs HP126 
 
