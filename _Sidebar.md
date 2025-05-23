@@ -6,7 +6,7 @@
   - [NanoPlot (Long Reads)](Flye-and-NanoPlot)
 
 -  ### **Preprocessing**
-  - [Trimmomatic Workflow](trimming/trimmomatic.md)
+  - [Trimmomatic Workflow](trimmomatic-code)
 
 -  ### **Genome Assembly**
   - [Flye Assembly](assembly/flye.md)
