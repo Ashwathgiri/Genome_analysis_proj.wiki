@@ -26,6 +26,6 @@
 
 -  ### **RNA-seq Analysis**
   - [RNA Short Reads Overview](RNA-short-reads)
-  - [Differential Expression: DESeq2](RNA-short-reads/deseq2)
-  - [Analysis](RNA-short-reads/visualization.md)
+  - [Differential Expression: DESeq2](RNA-short-reads/#Differential-Expression-Analysis:-R7-vs-HP126)
+  - [Analysis](RNA-short-reads/#Analysis-of-the-results)
 
