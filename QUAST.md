@@ -69,7 +69,17 @@ quast.py \
 
 # Analysis and Results 
 
-## Plot results of the different strains 
+## Cumulative length Plot results of the different strains 
+
+![image](https://github.com/user-attachments/assets/8d1ae5f3-3f6c-4e18-bfd7-5024666c9497)
+>  Hp126
+
+![image](https://github.com/user-attachments/assets/f3c9bb1c-531c-466f-a994-0aab35f77bb6)
+> R7
+
+![image](https://github.com/user-attachments/assets/e965dc5a-05e4-495e-a367-e922e0ffea5d)
+> DV3
+
 
 ###
 
