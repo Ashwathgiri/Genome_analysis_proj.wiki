@@ -16,7 +16,7 @@ This SLURM batch script performs genome annotation on three polished assemblies 
 #SBATCH --mail-type=END,FAIL
 ```
 
-# Tools & Parameters
+# Parameters used 
 
 | Tool   | Purpose                     | Key Parameters                   |
 |--------|-----------------------------|----------------------------------|
