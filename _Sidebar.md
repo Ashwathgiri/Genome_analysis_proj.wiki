@@ -1,16 +1,32 @@
-#  Genome Assembly Wiki
+-  **Genome Analysis Project**
 
-- [Home](Home)
 
-##  Preprocessing
-- [Trimming using trimmomatic](Trimmomatic-code)
+-  **Quality Control**
+  - [FastQC Analysis](qc/fastqc.md)
+  - [NanoPlot (Long Reads)](qc/nanoplot.md)
 
-##  Assembly & Polishing
-- [Flye and NanoPlot](Flye-and-NanoPlot)
-- [Pilon](Pilon)
+-  **Preprocessing**
+  - [Trimmomatic Workflow](trimming/trimmomatic.md)
 
-##  Annotation
-- [Prokka](Prokka)
+-  **Genome Assembly**
+  - [Flye Assembly](assembly/flye.md)
+  - [Pilon Polishing](assembly/pilon.md)
 
-##  Quality Assessment
-- [QUAST](QUAST)
+-  **Genome Assembly Quality**
+  - [QUAST Evaluation](quality/quast.md)
+  - [BWA Alignment & Observations](quality/bwa.md)
+
+-  **Gene Annotation**
+  - [Prokka Annotation Summary](annotation/prokka.md)
+
+-  **Genome Comparison**
+  - [MUMmer Analysis](comparison/mummer.md)
+  - [Synteny (R7 vs HP126)](comparison/synteny.md)
+  - [ACT + R Workflow](comparison/act_analysis.md)
+
+-  **RNA-seq Analysis**
+  - [RNA Short Reads Overview](rnaseq/index.md)
+  - [Expression Quantification](rnaseq/featurecounts.md)
+  - [Differential Expression: DESeq2](rnaseq/deseq2.md)
+  - [Volcano Plot & Result Summary](rnaseq/visualization.md)
+
