@@ -3,7 +3,7 @@
 
 -  ### **Quality Control**
   - [FastQC Analysis](fastqc)
-  - [NanoPlot (Long Reads)](Flye-and-NanoPlot/Nanoplot-QC)
+  - [NanoPlot (Long Reads)](Flye-and-NanoPlot/#Nanoplot-QC)
 
 -  ### **Preprocessing**
   - [Trimmomatic Workflow](trimmomatic-code)
