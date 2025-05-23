@@ -77,10 +77,24 @@ Using MUMmer to align the polished genomes, the software created a dotplot visua
 Whats interesting is that somewhere in these differences their lies HP126’s capability to have improved production of oxytetracycline. While most of the genome stayed intact during mutagenesis, these specific changes could point us to the genetic tweaks that made the difference. Its like looking at two identical machines but something on one makes it better than the other 
 
 
+# ACT analysis
+
+Next in order was ACT analysis, ACT (Artemis Comparison Tool) is a software tool used to compare whole genome sequences at the nucleotide level. It is designed to identify regions of sequence similarity and detect structural variations such as insertions, deletions, inversions, and rearrangements. In this analysis, ACT is used to compare the genomes of Streptomyces rimosus strains to investigate genomic changes resulting from classical mutagenesis, particularly in the overproducer strain HP126 relative to its wild-type ancestor
+
+## Analysis and observation 
+
+![image](https://github.com/user-attachments/assets/a5eeda88-2ad9-4db1-9bd2-7ce98a10e03b)
+
+> ACT image of HP126 and R7 
+
+The Red block on the middle section which is almost across the whole genome in both views indicates a long contiguous region which could also possibly be the scaffold or the complete chromosome. It represents a strong nucleotide similarity and also in the same orientation. This suggests that the two genomes are highly conserved across that region, could possibly indicated the strong relationship between the two strains ( shared backbone structure) 
+
+The Blue line that are on the upper right corner which represent the reverse complimentary match. These lines that are diagonal in the image represent segments of from one of the genome that mates another in reverse orientation this could indicate inversions or rearrangements in the genome structure.
+
+The lines at the bottom right corner (blue and red) are translocated blocks or it can also represent insertions or deletions in one strain 
 
 
 
- 
 
 
 
