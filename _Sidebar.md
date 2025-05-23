@@ -17,7 +17,7 @@
   - [BWA Alignment & Observations](Genome-Assembly-Quality-Assessment)
 
 -  ### **Gene Annotation**
-  - [Prokka Annotation Summary](prokka)
+  - [Prokka Annotation](prokka)
 
 -  ### **Genome Comparison**
   - [MUMmer Analysis](comparison/mummer.md)
