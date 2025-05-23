@@ -21,7 +21,7 @@
 
 -  ### **Genome Comparison**
   - [MUMmer Analysis](Synterny-analysis)
-  - [Synteny (R7 vs HP126)](comparison/synteny.md)
+  - [Synteny (R7 vs HP126)](Synterny-analysis##Analysis-an-observation)
   - [ACT + R Workflow](comparison/act_analysis.md)
 
 -  ### **RNA-seq Analysis**
