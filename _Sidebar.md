@@ -9,11 +9,11 @@
   - [Trimmomatic Workflow](trimmomatic-code)
 
 -  ### **Genome Assembly**
-  - [Flye Assembly](assembly/flye.md)
-  - [Pilon Polishing](assembly/pilon.md)
+  - [Flye Assembly](Flye-and-NanoPlot/)
+  - [Pilon Polishing](pilon)
 
 -  ### **Genome Assembly Quality**
-  - [QUAST Evaluation](quality/quast.md)
+  - [QUAST Evaluation](QUAST)
   - [BWA Alignment & Observations](quality/bwa.md)
 
 -  ### **Gene Annotation**
