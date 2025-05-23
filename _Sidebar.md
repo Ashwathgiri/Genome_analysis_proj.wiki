@@ -2,7 +2,7 @@
 
 
 -  ### **Quality Control**
-  - [FastQC Analysis](qc/fastqc.md)
+  - [FastQC Analysis](fastqc)
   - [NanoPlot (Long Reads)](qc/nanoplot.md)
 
 -  ### **Preprocessing**
