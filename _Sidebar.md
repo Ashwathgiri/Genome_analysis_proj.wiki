@@ -9,7 +9,7 @@
   - [Trimmomatic Workflow](trimmomatic-code)
 
 -  ### **Genome Assembly**
-  - [Flye Assembly](Flye-and-NanoPlot/)
+  - [Flye Assembly](Flye-and-NanoPlot)
   - [Pilon Polishing](pilon)
 
 -  ### **Genome Assembly Quality**
@@ -22,7 +22,7 @@
 -  ### **Genome Comparison**
   - [MUMmer Analysis](Synterny-analysis)
   - [Synteny (R7 vs HP126)](Synterny-analysis/#Analysis-and-observation)
-  - [ACT + R Workflow](comparison/act_analysis.md)
+  - [ACT + R Workflow](Synterny-analysis/#ACT-analysis)
 
 -  ### **RNA-seq Analysis**
   - [RNA Short Reads Overview](rnaseq/index.md)
