@@ -18,7 +18,7 @@ This script performs de novo genome assembly using Flye on Nanopore reads, follo
 
 ```
 
-# Tools & Parameters
+# Software and parameters set 
 
 | Tool     | Purpose                             | Parameters / Notes                         |
 | -------- | ----------------------------------- | ------------------------------------------ |
@@ -101,9 +101,9 @@ From the flye output, we can identify contigs labeled as repeat regions in Flye 
 
 | Strain       | Repeat Contig | Length (bp) | 
 |--------------|---------------|-------------|
-| SRR24413066  | contig_3      | 550,785     | 
-| SRR24413081  | contig_3      | 1,032,000   |
-| SRR24413081  | contig_4      | 550,827     | 
+| HP126  | contig_3      | 550,785     | 
+| R7  | contig_3      | 1,032,000   |
+| DV3  | contig_4      | 550,827     | 
 
 # Nanoplot QC
 
