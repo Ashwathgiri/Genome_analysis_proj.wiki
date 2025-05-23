@@ -7,7 +7,7 @@ This script performs de novo genome assembly using Flye on Nanopore reads, follo
 #!/bin/bash
 #SBATCH -A uppmax2025-3-3
 #SBATCH -p core
-#SBATCH -n 4
+#SBATCH -n 2
 #SBATCH -t 1-00:00:00
 #SBATCH -M snowy
 #SBATCH -J flye_nanoplot
