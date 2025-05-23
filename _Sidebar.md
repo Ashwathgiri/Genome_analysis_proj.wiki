@@ -14,10 +14,10 @@
 
 -  ### **Genome Assembly Quality**
   - [QUAST Evaluation](QUAST)
-  - [BWA Alignment & Observations](quality/bwa.md)
+  - [BWA Alignment & Observations](Genome-Assembly-Quality-Assessment)
 
 -  ### **Gene Annotation**
-  - [Prokka Annotation Summary](annotation/prokka.md)
+  - [Prokka Annotation Summary](prokka)
 
 -  ### **Genome Comparison**
   - [MUMmer Analysis](comparison/mummer.md)
