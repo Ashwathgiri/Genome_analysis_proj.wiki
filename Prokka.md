@@ -36,7 +36,7 @@ This SLURM batch script performs genome annotation on three polished assemblies 
 #!/bin/bash
 #SBATCH -A uppmax2025-3-3
 #SBATCH -p core
-#SBATCH -n 8
+#SBATCH -n 2
 #SBATCH -t 2-00:00:00
 #SBATCH -M snowy
 #SBATCH -J PROKKA
